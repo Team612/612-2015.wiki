@@ -9,18 +9,18 @@ Programming efforts:
 * Joystick OI interface
 * a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple
 * Subsystems
-** DriveTrain
+    * DriveTrain
 * Commands
-** Drive
-** AutonomousSimple
+    * Drive
+    * AutonomousSimple
 
 ### Week 3 Robot
 *Subsystems to add and implement:
-** Elevator
-** Latch
+    * Elevator
+    * Latch
 *Commands to add and implement:
-** ElevatorRaise
-** ElevatorLower
-** LatchOpen
-** LatchClose
+    * ElevatorRaise
+    * ElevatorLower
+    * LatchOpen
+    * LatchClose
 
