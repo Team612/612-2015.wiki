@@ -15,10 +15,10 @@ Programming efforts:
     * AutonomousSimple
 
 ### Week 3 Robot
-*Subsystems to add and implement:
+* Subsystems to add and implement:
     * Elevator
     * Latch
-*Commands to add and implement:
+* Commands to add and implement:
     * ElevatorRaise
     * ElevatorLower
     * LatchOpen
