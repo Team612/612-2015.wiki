@@ -1,5 +1,5 @@
 
-### Week 2 Robot
+### Week 2 Robot (due 1/18/2015)
 This milestone should have a robot with:
 * Correctly set up Eclipse and git for every team member in linux and windows
 * Correctly set up Driver Station laptop
@@ -14,7 +14,7 @@ Programming efforts:
     * Drive
     * AutonomousSimple
 
-### Week 3 Robot
+### Week 3 Robot (due 1/25/2015)
 * Subsystems to add and implement:
     * Elevator
     * Latch
