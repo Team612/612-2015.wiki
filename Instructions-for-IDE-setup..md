@@ -1,7 +1,3 @@
-That's old, check here: http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java
-
-and here: http://first.wpi.edu/FRC/roborio/release/eclipse/
-
 All members must have properly configured IDEs to compile and deploy code onto the robot this season. Instructions can be found [here at screenstepslive.com](http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), but some of the steps are not explained in enough detail.
 
 The toolchain required by FRC can be found [at first.wpi.edu](http://first.wpi.edu/FRC/roborio/toolchains/). Download the correct installer for your platform, or in the case of a Linux distro follow [the given directions](http://first.wpi.edu/FRC/roborio/toolchains/FRCLinuxToolchain.txt). If on Windows, be sure to run the installer from your desktop (or some other location on your desired hard drive), because it will install to the USB device or other external media if attempted. Note that this step should be done before installing Eclipse, but SHOULD be able to be done afterwards.
