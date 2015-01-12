@@ -1,0 +1,15 @@
+That's old, check here: http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java
+
+and here: http://first.wpi.edu/FRC/roborio/release/eclipse/
+
+All members must have properly configured IDEs to compile and deploy code onto the robot this season. Instructions can be found [here at screenstepslive.com](http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), but some of the steps are not explained in enough detail.
+
+The toolchain required by FRC can be found [at first.wpi.edu](http://first.wpi.edu/FRC/roborio/toolchains/). Download the correct installer for your platform, or in the case of a Linux distro follow [the given directions](http://first.wpi.edu/FRC/roborio/toolchains/FRCLinuxToolchain.txt). If on Windows, be sure to run the installer from your desktop (or some other location on your desired hard drive), because it will install to the USB device or other external media if attempted. Note that this step should be done before installing Eclipse, but SHOULD be able to be done afterwards.
+
+In general, the second step is to install Eclipse. BE VERY CAREFUL WHEN INSTALLING THE ECLIPSE FOR C++ IDE! The most-often used version of the Eclipse IDE for C/C++ Developers is built on top of Eclipse Kepler rather than Eclipse Luna, which breaks compatibility with the FRC add-on/package. You must install the vanilla version of Eclipse Luna, then install the Eclipse CDT (C/C++ Developer Tools package), or follow [this link to get the correct version of Eclipse Luna](https://eclipse.org/downloads/packages/eclipse-ide-cc-developers/lunar).
+
+Steps for configuration can be found in the guide supplied at [screenstepslive.com](http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), but the Java-related ones can be ignored.
+
+Next, the FRC plugin for Eclipse must be added. BE ABSOLUTELY SURE TO DO THIS AFTER INSTALLING THE TOOLCHAIN. In some cases, it has been found that installing the toolchain after installing the plugin may break references to the toolchain inside of Eclipse. [status: unverified]. Follow the relevant guide for online or offline installation. I recommend the online method because it is easier and is slightly shorter than the offline installation. The plugin URL for Eclipse is [http://first.wpi.edu/FRC/roborio/release/eclipse/](http://first.wpi.edu/FRC/roborio/release/eclipse/), and the URL for downloading the offline zip file is [http://first.wpi.edu/FRC/roborio/zipfile/](http://first.wpi.edu/FRC/roborio/zipfile/).
+
+After this, verify that the installation is working by generating a test project. Go to: File, New, Project in the Eclipse menu, then scroll down until you find WPILib Robot C++ Development. Create a project of this type and type Ctrl+B to build it. If this completes successfully, you have successfully completed installation.
