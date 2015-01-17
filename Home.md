@@ -5,24 +5,24 @@ This milestone should have a robot with:
 * [ ] Correctly set up Driver Station laptop & several team members with backup driver stations
 
 Programming efforts:
-* a Drive Train (simple Arcade drive will suffice)
-* Joystick OI interface
-* a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple
-* Subsystems
-    * DriveTrain
-* Commands
-    * Drive
-    * AutonomousSimple
+* [x] a Drive Train (simple Arcade drive will suffice)
+* [ ] Joystick OI interface
+* [ ] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple
+* [x] Subsystems
+    * [x] DriveTrain
+* [x] Commands
+    * [x] Drive
+    * [ ] AutonomousSimple
 
 ### Week 3 Robot (due 1/25/2015)
 * Subsystems to add and implement:
-    * Elevator
-    * Latch
+    * [ ] Elevator
+    * [ ] Latch
     * Shifter?
 * Commands to add and implement:
-    * ElevatorRaise
-    * ElevatorLower
-    * LatchOpen
-    * LatchClose
-    * ShiftGear?
+    * [ ] ElevatorRaise
+    * [ ] ElevatorLower
+    * [ ] LatchOpen
+    * [ ] LatchClose
+    * [ ] ShiftGear?
 
