@@ -1,8 +1,8 @@
 
 ### Week 2 Robot (due 1/18/2015)
 This milestone should have a robot with:
-* Correctly set up Eclipse and git for every team member in linux and windows
-* Correctly set up Driver Station laptop & several team members with backup driver stations
+* [ ] Correctly set up Eclipse and git for every team member in linux and windows
+* [ ] Correctly set up Driver Station laptop & several team members with backup driver stations
 
 Programming efforts:
 * a Drive Train (simple Arcade drive will suffice)
