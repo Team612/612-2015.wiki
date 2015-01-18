@@ -36,14 +36,18 @@ Programming efforts:
 * [ ] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
 * [ ] 2 programmed Elevator positions to carry totes (changed via button push)
 * [ ] Add sensors to appropriate subsystems
+* [ ] Investigate using LEDs on the robot as feedback to the driver
+* [ ] Get the camera working on the robot (viewable on the Driver station laptop)
 
 ### Week 4 Robot (due 2/1/2015)
 Programming efforts:
 * [ ] Create at least 4 unit tests for the robot
 * [ ] Vision processing causes the robot to move
 * [ ] Datalogging with additional sensors
+* [ ] Refine joystick button mapping
+* [ ] Investigate using the LiveWindow on the driver station dashboard
 
 ### Week 5 Robot (due 2/8/2015)
 Programming efforts:
 * [ ] Vision processing aligns the robot to a tote
-* [ ] Command Sequence to drive towards a tote, grab it, and lift. 
+* [ ] Command sequence to drive towards a tote, grab it, and lift. 
