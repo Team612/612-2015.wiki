@@ -6,8 +6,7 @@ This milestone should have a robot with:
 
 Programming efforts:
 * [x] a Drive Train (simple Arcade drive will suffice)
-* [ ] Joystick OI interface
-* [ ] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple
+* [ ] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple (has programming errors to resolve)
 * [x] Subsystems
     * [x] DriveTrain
 * [x] Commands
@@ -15,17 +14,26 @@ Programming efforts:
     * [ ] AutonomousSimple
 
 ### Week 3 Robot (due 1/25/2015)
-* Subsystems to add and implement:
-    * [ ] Elevator #54 and implement
-    * [ ] Latch #54 and implement
-    * Shifter?
-* Commands to add and implement:
+Discuss with drive team:
+* [ ] Define best-guess joystick button mapping
+Programming efforts:
+* [ ] Subsystems to add and implement:
+    * [ ] Elevator --- See issue #54 and implement
+    * [ ] Latch --- See issue #54 and implement
+    * [ ] PDB for Power Distribution Board
+    * [ ] MecanumDrivetrain implementation
+    * [ ] Forks ? To go with created ForksOut/ForksIn commands 
+* [ ] Commands to add and implement:
     * [ ] ElevatorRaise
     * [ ] ElevatorLower
     * [ ] LatchOpen
     * [ ] LatchClose
-    * [ ] ShiftGear?
+* [ ] Joystick OI interface
+* [ ] Add code to `CommandBase.cpp` for each subsystem
+* [ ] Vision algorithm exploration with several images of the totes
+* [ ] Datalogging of Joystick and motor values
 
 ### Week 4 Robot (due 2/1/2015)
-
+Programming efforts:
+* [ ] Create at least 4 unit tests for the robot
 
