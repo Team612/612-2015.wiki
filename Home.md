@@ -38,6 +38,8 @@ Programming efforts:
 * [ ] Add sensors to appropriate subsystems
 * [ ] Investigate using LEDs on the robot as feedback to the driver
 * [ ] Get the camera working on the robot (viewable on the Driver station laptop)
+* [ ] Update `gh-pages` branch with latest documentation
+* [ ] Test Mecanum drive
 
 ### Week 4 Robot (due 2/1/2015)
 Programming efforts:
@@ -45,6 +47,7 @@ Programming efforts:
 * [ ] Vision processing causes the robot to move
 * [ ] Datalogging with additional sensors
 * [ ] Refine joystick button mapping
+* [ ] Refine Mecanum drive (perhaps sensors can help)
 * [ ] Investigate using the LiveWindow on the driver station dashboard
 
 ### Week 5 Robot (due 2/8/2015)
