@@ -16,8 +16,8 @@ Programming efforts:
 
 ### Week 3 Robot (due 1/25/2015)
 * Subsystems to add and implement:
-    * [ ] Elevator (#54 and implement)
-    * [ ] Latch (#54 and implement)
+    * [ ] Elevator #54 and implement
+    * [ ] Latch #54 and implement
     * Shifter?
 * Commands to add and implement:
     * [ ] ElevatorRaise
