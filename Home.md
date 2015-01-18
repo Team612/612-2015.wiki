@@ -16,6 +16,7 @@ Programming efforts:
 ### Week 3 Robot (due 1/25/2015)
 Discuss with drive team:
 * [ ] Define best-guess joystick button mapping
+
 Programming efforts:
 * [ ] Subsystems to add and implement:
     * [ ] Elevator --- See issue #54 and implement
@@ -32,8 +33,17 @@ Programming efforts:
 * [ ] Add code to `CommandBase.cpp` for each subsystem
 * [ ] Vision algorithm exploration with several images of the totes
 * [ ] Datalogging of Joystick and motor values
+* [ ] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
+* [ ] 2 programmed Elevator positions to carry totes (changed via button push)
+* [ ] Add sensors to appropriate subsystems
 
 ### Week 4 Robot (due 2/1/2015)
 Programming efforts:
 * [ ] Create at least 4 unit tests for the robot
+* [ ] Vision processing causes the robot to move
+* [ ] Datalogging with additional sensors
 
+### Week 5 Robot (due 2/8/2015)
+Programming efforts:
+* [ ] Vision processing aligns the robot to a tote
+* [ ] Command Sequence to drive towards a tote, grab it, and lift. 
