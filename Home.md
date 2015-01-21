@@ -38,7 +38,7 @@ Programming efforts:
 * [ ] Add sensors to appropriate subsystems
 * [ ] Investigate using LEDs on the robot as feedback to the driver
 * [ ] Get the camera working on the robot (viewable on the Driver station laptop)
-* [ ] Update `gh-pages` branch with latest documentation
+* [x] Update `gh-pages` branch with latest documentation
 * [ ] Test Mecanum drive
 
 ### Week 4 Robot (due 2/1/2015)
