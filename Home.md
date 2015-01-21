@@ -49,6 +49,7 @@ Programming efforts:
 * [ ] Refine joystick button mapping
 * [ ] Refine Mecanum drive (perhaps sensors can help)
 * [ ] Investigate using the LiveWindow on the driver station dashboard
+* [ ] PDB information could be used to disable non-critical robot features if necessary
 
 ### Week 5 Robot (due 2/8/2015)
 Programming efforts:
