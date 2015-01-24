@@ -40,6 +40,8 @@ Programming efforts:
 * [ ] Get the camera working on the robot (viewable on the Driver station laptop)
 * [x] Update `gh-pages` branch with latest documentation
 * [ ] Test Mecanum drive
+* [ ] Configure the router
+* [ ] 
 
 ### Week 4 Robot (due 2/1/2015)
 Programming efforts:
