@@ -6,12 +6,12 @@ This milestone should have a robot with:
 
 Programming efforts:
 * [x] a Drive Train (simple Arcade drive will suffice)
-* [ ] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple (has programming errors to resolve)
+* [x] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple (has programming errors to resolve)
 * [x] Subsystems
     * [x] DriveTrain
 * [x] Commands
     * [x] Drive
-    * [ ] AutonomousSimple
+    * [x] AutonomousSimple
 
 ### Week 3 Robot (due 1/25/2015)
 Discuss with drive team:
@@ -19,21 +19,21 @@ Discuss with drive team:
 
 Programming efforts:
 * [ ] Subsystems to add and implement:
-    * [ ] Elevator --- See issue #54 and implement
-    * [ ] Latch --- See issue #54 and implement
+    * [x] Elevator --- See issue #54 and implement
+    * [x] Latch --- See issue #54 and implement
     * [ ] PDB for Power Distribution Board
-    * [ ] MecanumDrivetrain implementation
-    * [ ] Forks ? To go with created ForksOut/ForksIn commands 
+    * [x] MecanumDrivetrain implementation
+    * [x] Forks ? To go with created ForksOut/ForksIn commands 
 * [ ] Commands to add and implement:
     * [ ] ElevatorRaise
     * [ ] ElevatorLower
     * [ ] LatchOpen
     * [ ] LatchClose
-* [ ] Joystick OI interface
+* [x] Joystick OI interface
 * [ ] Add code to `CommandBase.cpp` for each subsystem
 * [ ] Vision algorithm exploration with several images of the totes
 * [ ] Datalogging of Joystick and motor values
-* [ ] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
+* [x] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
 * [ ] 2 programmed Elevator positions to carry totes (changed via button push)
 * [ ] Add sensors to appropriate subsystems
 * [ ] Investigate using LEDs on the robot as feedback to the driver
