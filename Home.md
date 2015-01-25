@@ -1,8 +1,8 @@
 
 ### Week 2 Robot (due 1/18/2015)
 This milestone should have a robot with:
-* [ ] Correctly set up Eclipse and git for every team member in linux and windows
-* [ ] Correctly set up Driver Station laptop & several team members with backup driver stations
+* [x] Correctly set up Eclipse and git for every team member in linux and windows
+* [x] Correctly set up Driver Station laptop & several team members with backup driver stations
 
 Programming efforts:
 * [x] a Drive Train (simple Arcade drive will suffice)
@@ -21,27 +21,26 @@ Programming efforts:
 * [ ] Subsystems to add and implement:
     * [x] Elevator --- See issue #54 and implement
     * [x] Latch --- See issue #54 and implement
-    * [ ] PDB for Power Distribution Board
+    * [x] PDB for Power Distribution Board
     * [x] MecanumDrivetrain implementation
     * [x] Forks ? To go with created ForksOut/ForksIn commands 
 * [ ] Commands to add and implement:
-    * [ ] ElevatorRaise
-    * [ ] ElevatorLower
+    * [x] ElevatorRaise
+    * [x] ElevatorLower
     * [ ] LatchOpen
     * [ ] LatchClose
 * [x] Joystick OI interface
 * [ ] Add code to `CommandBase.cpp` for each subsystem
-* [ ] Vision algorithm exploration with several images of the totes
+* [x] Vision algorithm exploration with several images of the totes
 * [ ] Datalogging of Joystick and motor values
 * [x] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
 * [ ] 2 programmed Elevator positions to carry totes (changed via button push)
-* [ ] Add sensors to appropriate subsystems
+* [x] Add sensors to appropriate subsystems
 * [ ] Investigate using LEDs on the robot as feedback to the driver
 * [ ] Get the camera working on the robot (viewable on the Driver station laptop)
 * [x] Update `gh-pages` branch with latest documentation
 * [ ] Test Mecanum drive
-* [ ] Configure the router
-* [ ] 
+* [x] Configure the router 
 
 ### Week 4 Robot (due 2/1/2015)
 Programming efforts:
