@@ -1,22 +1,17 @@
-
-### Week 2 Robot (due 1/18/2015)
-This milestone should have a robot with:
-* [x] Correctly set up Eclipse and git for every team member in linux and windows
-* [x] Correctly set up Driver Station laptop & several team members with backup driver stations
-
-Programming efforts:
-* [x] a Drive Train (simple Arcade drive will suffice)
-* [x] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple (has programming errors to resolve)
-* [x] Subsystems
-    * [x] DriveTrain
-* [x] Commands
-    * [x] Drive
-    * [x] AutonomousSimple
-
-### Week 3 Robot (due 1/25/2015)
+### Week 4 Robot (due 2/1/2015)
 Discuss with drive team:
 * [ ] Define best-guess joystick button mapping
 
+Programming efforts:
+* [ ] Create at least 4 unit tests for the robot
+* [ ] Vision processing causes the robot to move
+* [ ] Datalogging with additional sensors
+* [ ] Refine joystick button mapping
+* [ ] Refine Mecanum drive (perhaps sensors can help)
+* [ ] Investigate using the LiveWindow on the driver station dashboard
+* [ ] PDB information could be used to disable non-critical robot features if necessary
+
+### Week 3 Robot (due 1/25/2015)
 Programming efforts:
 * [x] Subsystems to add and implement:
     * [x] Elevator --- See issue #54 and implement
@@ -42,17 +37,24 @@ Programming efforts:
 * [ ] Test Mecanum drive
 * [x] Configure the router 
 
-### Week 4 Robot (due 2/1/2015)
-Programming efforts:
-* [ ] Create at least 4 unit tests for the robot
-* [ ] Vision processing causes the robot to move
-* [ ] Datalogging with additional sensors
-* [ ] Refine joystick button mapping
-* [ ] Refine Mecanum drive (perhaps sensors can help)
-* [ ] Investigate using the LiveWindow on the driver station dashboard
-* [ ] PDB information could be used to disable non-critical robot features if necessary
+### Week 2 Robot (due 1/18/2015)
+This milestone should have a robot with:
+* [x] Correctly set up Eclipse and git for every team member in linux and windows
+* [x] Correctly set up Driver Station laptop & several team members with backup driver stations
 
-### Week 5 Robot (due 2/8/2015)
+Programming efforts:
+* [x] a Drive Train (simple Arcade drive will suffice)
+* [x] a simple Autonomous to drive forward for 4 seconds and stop.  Implemented as a Command AutonomousSimple (has programming errors to resolve)
+* [x] Subsystems
+    * [x] DriveTrain
+* [x] Commands
+    * [x] Drive
+    * [x] AutonomousSimple
+
+
+
+
+### Future Week 5 Robot (due 2/8/2015)
 Programming efforts:
 * [ ] Vision processing aligns the robot to a tote
 * [ ] Command sequence to drive towards a tote, grab it, and lift. 
