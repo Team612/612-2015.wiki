@@ -18,7 +18,7 @@ Discuss with drive team:
 * [ ] Define best-guess joystick button mapping
 
 Programming efforts:
-* [ ] Subsystems to add and implement:
+* [x] Subsystems to add and implement:
     * [x] Elevator --- See issue #54 and implement
     * [x] Latch --- See issue #54 and implement
     * [x] PDB for Power Distribution Board
