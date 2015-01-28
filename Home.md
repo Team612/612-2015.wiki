@@ -5,7 +5,7 @@ Discuss with drive team:
 Programming efforts:
 * [ ] Vision processing causes the robot to move (Implement a `Command` that does so)
 * [ ] Refine Mecanum drive (perhaps sensors can help)
-* [ ] Implement a `CommandGroup`
+* [ ] Implement a `CommandGroup` #93
 * [ ] Implement a second autonomous mode
 * [ ] Create at least 4 unit tests for the robot
 * [ ] Datalogging with additional sensors
