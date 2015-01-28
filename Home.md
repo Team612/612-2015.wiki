@@ -5,8 +5,8 @@ Discuss with drive team:
 Programming efforts:
 * [ ] Vision processing causes the robot to move (Implement a `Command` that does so)
 * [ ] Refine Mecanum drive (perhaps sensors can help)
-* [ ] Implement a `CommandGroup` #93
-* [ ] Implement a second autonomous mode
+* [ ] Implement a `CommandGroup` [#93](https://github.com/Chantilly612Code/612-2015/issues/93)
+* [ ] Implement a second autonomous mode [#94](https://github.com/Chantilly612Code/612-2015/issues/94)
 * [ ] Create at least 4 unit tests for the robot
 * [ ] Datalogging with additional sensors
 * [ ] Investigate using the LiveWindow on the driver station dashboard
