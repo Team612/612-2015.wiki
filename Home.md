@@ -4,12 +4,12 @@ Discuss with drive team:
 
 Programming efforts:
 * [ ] Vision processing causes the robot to move (Implement a `Command` that does so) [#92](https://github.com/Chantilly612Code/612-2015/issues/92)
-* [ ] Refine Mecanum drive (perhaps sensors can help)
 * [ ] Implement a `CommandGroup` [#93](https://github.com/Chantilly612Code/612-2015/issues/93)
 * [ ] Implement a second autonomous mode [#94](https://github.com/Chantilly612Code/612-2015/issues/94)
 * [ ] Create at least 4 unit tests for the robot
 * [ ] Datalogging with additional sensors
 * [ ] Investigate using the LiveWindow on the driver station dashboard
+* [ ] Refine Mecanum drive (perhaps sensors can help)
 * [ ] PDB information could be used to disable non-critical robot features if necessary
 
 ### Week 3 Robot (due 1/25/2015)
