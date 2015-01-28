@@ -1,3 +1,8 @@
+### Future Week 5 Robot (due 2/8/2015)
+Programming efforts:
+* [ ] Vision processing aligns the robot to a tote
+* [ ] Command sequence to drive towards a tote, grab it, and lift. 
+
 ### Week 4 Robot (due 2/1/2015)
 Discuss with drive team:
 * [ ] Define best-guess joystick button mapping
@@ -51,11 +56,3 @@ Programming efforts:
 * [x] Commands
     * [x] Drive
     * [x] AutonomousSimple
-
-
-
-
-### Future Week 5 Robot (due 2/8/2015)
-Programming efforts:
-* [ ] Vision processing aligns the robot to a tote
-* [ ] Command sequence to drive towards a tote, grab it, and lift. 
