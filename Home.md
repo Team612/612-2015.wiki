@@ -3,11 +3,12 @@ Discuss with drive team:
 * [ ] Define best-guess joystick button mapping
 
 Programming efforts:
-* [ ] Create at least 4 unit tests for the robot
-* [ ] Vision processing causes the robot to move
-* [ ] Datalogging with additional sensors
-* [ ] Refine joystick button mapping
+* [ ] Vision processing causes the robot to move (Implement a `Command` that does so)
 * [ ] Refine Mecanum drive (perhaps sensors can help)
+* [ ] Implement a `CommandGroup`
+* [ ] Implement a second autonomous mode
+* [ ] Create at least 4 unit tests for the robot
+* [ ] Datalogging with additional sensors
 * [ ] Investigate using the LiveWindow on the driver station dashboard
 * [ ] PDB information could be used to disable non-critical robot features if necessary
 
