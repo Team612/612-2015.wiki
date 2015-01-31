@@ -38,9 +38,9 @@ Programming efforts:
 * [ ] 2 programmed Elevator positions to carry totes (changed via button push)
 * [x] Add sensors to appropriate subsystems
 * [ ] Investigate using LEDs on the robot as feedback to the driver
-* [ ] Get the camera working on the robot (viewable on the Driver station laptop)
+* [x] Get the camera working on the robot (viewable on the Driver station laptop)
 * [x] Update `gh-pages` branch with latest documentation
-* [ ] Test Mecanum drive
+* [x] Test Mecanum drive
 * [x] Configure the router 
 
 ### Week 2 Robot (due 1/18/2015)
