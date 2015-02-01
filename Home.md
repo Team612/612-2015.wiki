@@ -1,8 +1,12 @@
 ### Week 5 Robot (due 2/8/2015)
 Programming efforts:
-* [ ] Vision processing aligns the robot to a tote
-* [ ] Command sequence to drive towards a tote, grab it, and lift. 
+* [ ] Populate `OI.cpp` with `Joystick` and `JoystickButton` objects
+* [ ] Try out LiveWindow
+* [ ] Try out NetworkTables
+* [ ] Investigate `PIDController`, `PIDCommand`, and `PIDSubsystem` classes for the elevator
 * [ ] Doxygen formatted comments (see [guidance](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)).
+* [ ] Command sequence to drive towards a tote, grab it, and lift.
+* [ ] Vision processing aligns the robot to a tote
 
 ### Week 4 Robot (due 2/1/2015)
 Discuss with drive team:
