@@ -26,7 +26,7 @@ Programming efforts:
     * [x] PDB for Power Distribution Board
     * [x] MecanumDrivetrain implementation
     * [x] Forks ? To go with created ForksOut/ForksIn commands 
-* [ ] Commands to add and implement:
+* [x] Commands to add and implement:
     * [x] ElevatorRaise
     * [x] ElevatorLower
     * [x] LatchOpen
@@ -38,7 +38,7 @@ Programming efforts:
 * [x] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
 * [ ] 2 programmed Elevator positions to carry totes (changed via button push)
 * [x] Add sensors to appropriate subsystems
-* [ ] Investigate using LEDs on the robot as feedback to the driver
+* [x] Investigate using LEDs on the robot as feedback to the driver
 * [x] Get the camera working on the robot (viewable on the Driver station laptop)
 * [x] Update `gh-pages` branch with latest documentation
 * [x] Test Mecanum drive
