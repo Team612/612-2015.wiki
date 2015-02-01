@@ -1,7 +1,8 @@
-### Future Week 5 Robot (due 2/8/2015)
+### Week 5 Robot (due 2/8/2015)
 Programming efforts:
 * [ ] Vision processing aligns the robot to a tote
 * [ ] Command sequence to drive towards a tote, grab it, and lift. 
+* [ ] Doxygen formatted comments (see [guidance](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)).
 
 ### Week 4 Robot (due 2/1/2015)
 Discuss with drive team:
@@ -28,8 +29,8 @@ Programming efforts:
 * [ ] Commands to add and implement:
     * [x] ElevatorRaise
     * [x] ElevatorLower
-    * [ ] LatchOpen
-    * [ ] LatchClose
+    * [x] LatchOpen
+    * [x] LatchClose
 * [x] Joystick OI interface
 * [ ] Add code to `CommandBase.cpp` for each subsystem
 * [x] Vision algorithm exploration with several images of the totes
