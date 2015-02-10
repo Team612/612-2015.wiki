@@ -40,7 +40,7 @@ Programming efforts:
 * [x] Vision algorithm exploration with several images of the totes
 * [ ] Datalogging of Joystick and motor values
 * [x] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
-* [ ] 2 programmed Elevator positions to carry totes (changed via button push)
+* [x] 2 programmed Elevator positions to carry totes (changed via button push)
 * [x] Add sensors to appropriate subsystems
 * [x] Investigate using LEDs on the robot as feedback to the driver
 * [x] Get the camera working on the robot (viewable on the Driver station laptop)
