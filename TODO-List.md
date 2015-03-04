@@ -1,6 +1,6 @@
 ### Week 5 Robot (due 2/8/2015)
 Programming efforts:
-* [ ] Populate `OI.cpp` with `Joystick` and `JoystickButton` objects
+* [ ] Populate `OI.cpp` with `Joystick` and `JoystickButton` objects (partially complete)
 * [ ] Try out LiveWindow
 * [ ] Try out NetworkTables
 * [ ] Investigate `PIDController`, `PIDCommand`, and `PIDSubsystem` classes for the elevator
@@ -20,7 +20,7 @@ Programming efforts:
 * [ ] Datalogging with additional sensors
 * [ ] Investigate using the LiveWindow on the driver station dashboard
 * [ ] Refine Mecanum drive (perhaps sensors can help)
-* [ ] PDB information could be used to disable non-critical robot features if necessary
+* [x] PDB information could be used to disable non-critical robot features if necessary (implemented)
 
 ### Week 3 Robot (due 1/25/2015)
 Programming efforts:
@@ -36,9 +36,9 @@ Programming efforts:
     * [x] LatchOpen
     * [x] LatchClose
 * [x] Joystick OI interface
-* [ ] Add code to `CommandBase.cpp` for each subsystem
+* [x] Add code to `CommandBase.cpp` for each subsystem
 * [x] Vision algorithm exploration with several images of the totes
-* [ ] Datalogging of Joystick and motor values
+* [ ] Datalogging of Joystick and motor values (we're printing it out but not datalogging)
 * [x] Deploy code to the RobotRIO.  Demonstrate it runs on reboot.
 * [x] 2 programmed Elevator positions to carry totes (changed via button push)
 * [x] Add sensors to appropriate subsystems
@@ -49,6 +49,7 @@ Programming efforts:
 * [x] Configure the router 
 
 ### Week 2 Robot (due 1/18/2015)
+**DONE**
 This milestone should have a robot with:
 * [x] Correctly set up Eclipse and git for every team member in linux and windows
 * [x] Correctly set up Driver Station laptop & several team members with backup driver stations
